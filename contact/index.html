@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Page - IT Training</title>
+    <link
+      rel="shortcut icon"
+      href="../images/imgi_1_logo-dark.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="../src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
+  </head>
+  <body>
+    <header class="z-50 w-full">
+      <!-- First Header -->
+      <div class="w-full bg-[var(--secondary)] hidden lg:block" id="black">
+        <div
+          class="flex items-center justify-between h-14 px-8 text-white max-w-[1200px] mx-auto"
+        >
+          <!-- First Header Left -->
+          <div class="flex items-center">
+            <div class="border-r-[1px] border-gray-400 px-4">
+              <i class="fa-solid fa-phone text-[var(--primary)] text-[16px]"></i>
+              <span>Call: 123 4567 8901</span>
+            </div>
+            <div class="border-l-[1px] border-gray-400 px-4">
+              <i class="fa-solid fa-envelope text-[var(--primary)] text-[16px]"></i>
+              <span>Email: info@gmail.com</span>
+            </div>
+          </div>
+          <!-- First Header Right -->
+          <div class="first-header-right">
+            <a
+              href="#"
+              class="py-3.5 px-12 flex items-center gap-3 text-lg"
+              >
+              <div class="bg-[#25D366] h-8 w-8 p-4 flex items-center justify-center rounded-full">
+
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>Whatsapp
+            </a>
+          </div>
+        </div>
+      </div>
+      
+
+      <!-- Second Header -->
+      <!-- Laptop Second Header -->
+      <div class="fixed z-50 hidden lg:block w-full bg-white shadow-md shadow-gray-400 transition-all duration-700 ease-in-out" id="white">
+        <div
+          class="flex items-center justify-between max-w-[1200px] mx-auto px-8 py-3"
+        >
+          <!-- Logo -->
+          <a href="/"><img src="../images/imgi_1_logo-dark.png" alt="" /></a>
+          <!-- Menu -->
+          <nav>
+            <ul class="flex items-center gap-8">
+              <li><a href="/" class="men font-semibold hover:text-[var(--primary)] text-[var(--secondary)]">Home</a></li>
+              <li class="relative z-50">
+                <a
+                  href="/about/"
+                  class="men font-semibold hover:text-[var(--primary)] text-[var(--secondary)] transition-all duration-500 ease-in-out"
+                  >About</a
+                >
+              </li>
+              <li class="relative" id="courses">
+                <a
+                  href="/courses/"
+                  class="men font-semibold hover:text-[var(--primary)] text-[var(--secondary)] transition-all duration-500 ease-in-out"
+                  >Courses <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul
+                  id="course-list"
+                  class="absolute top-[45px] left-[-50px] w-[300px] p-3.5 rounded-md shadow-sm shadow-gray-300 bg-white flex flex-col gap-3"
+                >
+                  <li id="data-course" class="group cursor-pointer">
+                    <a href="/courses/data-analysis" aria-disabled="true" class="group-hover:text-[var(--primary)] text-[var(--secondary)] font-semibold">Data Analysis <i class="fa-solid fa-chevron-left"></i></a>
+
+                    <ul id="data-course-list" class="absolute top-[45px] left-[-50px] w-[300px] p-3.5 rounded-md shadow-sm shadow-gray-300 bg-white flex flex-col gap-3">
+                      <li><a href="/courses/data-analysis/excel-powerbi" class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out">Excel & Power Bi</a></li>
+                      <li><a href="/courses/data-analysis/sql-tableau" class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out">Sql & Tableau</a></li>
+                      <li><a href="/courses/data-analysis/data-python" class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out">Python</a></li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/web-design/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Web Design</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/frontend-development/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Frontend Web Development</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/backend-development/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Backend Web Development</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/graphics-design/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Graphics Design</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/cybersecurity/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Cybersecurity</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/virtual-assistant/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Virtual Assistance</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/computer-appreciation/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Computer Appreciation</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/uiux-design/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >UI/UX Design</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="relative z-50">
+                <a
+                  href="/contact/"
+                  class="men font-semibold transition-all duration-500 ease-in-out"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <!-- Mobile Second Header -->
+      <div class="w-full block lg:hidden shadow-md shadow-gray-600 bg-white fixed z-50">
+        <div
+          class="flex items-center justify-between max-w-[1200px] mx-auto px-8 py-3"
+        >
+          <a href="/"><img src="../images/imgi_1_logo-dark.png" alt="" /></a>
+          <button class="text-2xl text-[var(--secondary)]"><i class="fa-solid fa-bars" id="bar-menu"></i></button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <aside class="transition-all duration-900 ease-in-out">
+           <div class="fixed top-0 bottom-0 left-0 right-0 bg-[#000000ae] dark" id="dark"></div>
+         <div class="fixed top-0 bottom-0 w-[80%] bg-white overflow-y-scroll">
+          <div class="p-5 flex items-center justify-between border-b-[1px] border-gray-300">
+            <a href="/"><img src="../images/imgi_1_logo-dark.png" alt=""></a>
+            <button id="x"><i class="fa-solid fa-x"></i></button>
+          </div>
+          <!-- Menu Items -->
+           <nav class="p-3 flex flex-col gap-4">
+            <a href="/" class="men border-b-[1px] border-gray-300 py-2 font-semibold text-[var(--secondary)]">Home</a>
+            <a href="/about/" class="men border-b-[1px] border-gray-300 py-2 font-semibold text-[var(--secondary)]">About</a>
+            <ul class="flex justify-between items-center border-b-[1px] border-gray-300">
+              <a href="/courses/" class="group men py-2 font-semibold text-[var(--secondary)]">Courses</a> <i id="course-drop" class="fa-solid fa-chevron-down"></i>
+            </ul>
+            <ul id="course-drop-content" class="hidden gap-5">
+               <li id="data-course" class="flex justify-between items-center">
+                    <a href="/courses/data-analysis" aria-disabled="true" class="text-[var(--secondary)] font-semibold">Data Analysis</a> <i id="data-drop" class="fa-solid fa-chevron-down"></i>
+                  </li>
+                  <ul id="data-drop-content" class="hidden gap-3 border-b-2 border-gray-300 pb-4">
+                      <li><a href="/courses/data-analysis/excel-powerbi" class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out">Excel & Power Bi</a></li>
+                      <li><a href="/courses/data-analysis/sql-tableau" class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out">Sql & Tableau</a></li>
+                      <li><a href="/courses/data-analysis/data-python" class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out">Python</a></li>
+                    </ul>
+                  <li>
+                    <a
+                      href="/courses/web-design/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Web Design</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/frontend-development/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Frontend Web Development</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/backend-development/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Backend Web Development</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/graphics-design/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Graphics Design</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/cybersecurity/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Cybersecurity</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/virtual-assistant/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Virtual Assistance</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/computer-appreciation/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Computer Appreciation</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/uiux-design/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >UI/UX Design</a
+                    >
+                  </li>
+              </ul>
+            <a href="/contact/" class="men border-b-[1px] border-gray-300 py-2 font-semibold">Contact</a>
+           </nav>
+         </div>
+        </aside>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+     <section class="w-full bg-[var(--bg)] h-[300px] lg:h-[400px] flex items-center justify-center overflow-hidden">
+      <div class="max-w-[1200px] mx-auto flex flex-col items-center justify-center relative top-11">
+        <img src="../images/Untitled_design__45_-removebg-preview.png" alt="" class="box1 absolute -top-44 -left-96">
+        <img src="../images/Untitled_design__45_-removebg-preview.png" alt="" class="absolute top-2 left-[600px]">
+        <h1 class="text-[var(--secondary)] text-4xl lg:text-6xl font-bold">Contact Us</h1>
+        <h3 class="text-[var(--secondary)] mt-6"><a href="/" class="text-black hover:text-[var(--primary)]">Home</a> <i class="fa-solid fa-chevron-right text-[var(--primary)]"></i> <span class="font-semibold">Contact</span></h3>
+      </div>
+    </section>
+
+    <!-- Form -->
+    <section class="w-full">
+      <div
+        class="max-w-[1200px] mx-auto py-32 px-3 flex flex-col lg:flex-row items-start justify-between mb-[-90px] lg:mb-[-180px]"
+      >
+        <!-- Contact Details -->
+        <div class="w-full lg:w-[50%]">
+          <h1 class="text-3xl font-semibold w-full lg:w-[70%] text-[var(--secondary)]">
+            We're Always Eager to Hear From You!
+          </h1>
+          <div class="my-5">
+            <h3 class="font-semibold text-xl my-2">Address</h3>
+            <p class="text-gray-500 text-lg">No 5 Preston Close, licester</p>
+          </div>
+          <div class="my-5">
+            <h3 class="font-semibold text-xl my-2">Email</h3>
+            <p class="text-gray-500 text-lg">No 5 Preston Close, licester</p>
+          </div>
+          <div class="my-5">
+            <h3 class="font-semibold text-xl my-2">Phone</h3>
+            <p class="text-gray-500 text-lg">+234 906 835 1922</p>
+          </div>
+          <div class="mt-6 flex items-center gap-4">
+            <a
+              href="#"
+              class="h-[40px] w-[40px] flex items-center justify-center text-gray-400 border-2 border-gray-400 rounded-full p-[3px] hover:bg-[var(--primary)] hover:border-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+            <a
+              href="#"
+              class="h-[40px] w-[40px] flex items-center justify-center text-gray-400 border-2 border-gray-400 rounded-full p-[3px] hover:bg-[var(--primary)] hover:border-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a
+              href="#"
+              class="h-[40px] w-[40px] flex items-center justify-center text-gray-400 border-2 border-gray-400 rounded-full p-[3px] hover:bg-[var(--primary)] hover:border-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+            <a
+              href="#"
+              class="h-[40px] w-[40px] flex items-center justify-center text-gray-400 border-2 border-gray-400 rounded-full p-[3px] hover:bg-[var(--primary)] hover:border-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+          </div>
+        </div>
+        <!-- Contact Form -->
+        <div class="w-full lg:w-[50%] relative z-20">
+          <img
+            src="../images/Untitled_design__46_-removebg-preview.png"
+            alt=""
+            class="box3 h-[90px] lg:h-[170px] absolute top-3 lg:top-[-20px] left-[75%] lg:left-[71%] z-40"
+          />
+          <img
+            src="../images/Untitled_design__45_-removebg-preview.png"
+            alt=""
+            class="box3 hidden lg:block absolute top-32 left-[80%] -z-30"
+          />
+          <form
+            action="https://formspree.io/f/xwvebepv"
+            method="POST" id="contact-form"
+            class="max-w-lg mx-auto bg-white p-6 rounded-lg shadow-xl space-y-11 py-14 transition-all duration-700 ease-in-out"
+          >
+            <h2 class="text-2xl font-bold text-[var(--secondary)]">
+              CONTACT FORM
+            </h2>
+
+            <!-- Full Name -->
+            <div>
+              <label class="block text-sm font-medium text-gray-700">
+                Full Name
+              </label>
+              <input
+                type="text"
+                name="name"
+                required
+                class="mt-1 w-full rounded border-b-2 p-3 border-gray-300 focus:outline-none"
+                placeholder="John Doe"
+              />
+            </div>
+
+            <!-- Email -->
+            <div>
+              <label class="block text-sm font-medium text-gray-700">
+                Email Address
+              </label>
+              <input
+                type="email"
+                name="email"
+                required
+                class="mt-1 w-full rounded border-b-2 p-3 border-gray-300 focus:outline-none"
+                placeholder="john@example.com"
+              />
+            </div>
+
+            <!-- Subject -->
+            <div>
+              <label class="block text-sm font-medium text-gray-700">
+                Subject
+              </label>
+              <input
+                type="text"
+                name="subject"
+                required
+                class="mt-1 w-full rounded border-b-2 p-3 border-gray-300 focus:outline-none"
+                placeholder="Subject"
+              />
+            </div>
+
+            <!-- Textarea Message -->
+             <div>
+               <label class="block text-sm font-medium text-gray-700">
+                 Message
+                </label>
+                <textarea
+                name="message"
+                required
+                placeholder="Your Message"
+                class="mt-1 w-full rounded border-b-2 p-3 border-gray-300 focus:outline-none"
+                ></textarea>
+              </div>
+
+            <!-- Submit Button -->
+            <button
+              type="submit"
+              class="w-full bg-[var(--secondary)] text-white py-2 rounded-md hover:bg-[var(--primary)] transition cursor-pointer"
+            >
+              Register Now
+            </button>
+          </form>
+           <!-- Thank You Message -->
+            <div id="contact-success" class="bg-green-100 text-green-700 text-center h-[90vh] hidden flex-col items-center justify-center max-w-lg mx-auto p-6 rounded-lg shadow-xl space-y-11 py-14 transition-all duration-700 ease-in-out mt-4">
+              <h3 class="text-xl font-semibold">Thank you! 🎉</h3>
+              <p class="mt-2">Your message has been sent. We’ll get back to you shortly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="w-full">
+      <div class="max-w-[1200px] mx-auto flex items-center justify-center">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63610.49094891448!2d7.0913868144454595!3d4.829063638944266!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1068333fac306a85%3A0x379f8ca19f474b16!2sHeamedla%20Hotel%20And%20Suites%20Limited!5e0!3m2!1sen!2sng!4v1765658347503!5m2!1sen!2sng"
+          width="100%"
+          height="600"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </section>
+
+    <!-- Footer -->
+       <footer class="w-full bg-[var(--bg)]">
+        <div class="max-w-[1200px] mx-auto px-4 py-11 lg:py-24 flex flex-col items-center justify-center">
+          <div class="flex flex-col lg:flex-row items-start justify-center gap-7 mt-7">
+            <!-- foot1 -->
+            <div class="w-full lg:w-[45%]">
+              <a href="/"><img src="../images/imgi_1_logo-dark.png" /></a>
+              <p class="text-lg my-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Non aut illo corporis?</p>
+              <span class="flex items-center gap-2 text-lg"><p class="font-semibold">Location: </p>No 5 Preston Close, licester.</span>
+              <p class="text-lg"><span class="font-semibold">Call:</span> +234 906 835 1922</p>
+              <p class="text-lg"><span class="font-semibold">Email:</span> info@gmail.com</p>
+            </div>
+            <!-- foot2 -->
+             <div class="w-full lg:w-[25%] list-none flex flex-col gap-2">
+              <h2 class="font-semibold text-xl mb-2">Pages</h2>
+              <li><a href="/">Home</a></li>
+              <li><a href="/about">About</a></li>
+              <li><a href="/courses">Courses</a></li>
+              <li><a href="/contact">Contact</a></li>
+             </div>
+            <!-- foot3 -->
+             <div class="w-full lg:w-[25%] list-none flex flex-col gap-2">
+              <h2 class="font-semibold text-xl mb-2">Courses</h2>
+              <li><a href="/courses/data-analysis">Data Analysis</a></li>
+              <li><a href="#">Frontend Development</a></li>
+              <li><a href="#">Graphics Design</a></li>
+              <li><a href="#">Cybersecurity</a></li>
+             </div>
+            <!-- foot4 -->
+             <div class="w-full lg:w-[25%] list-none flex flex-col gap-2">
+              <h2 class="font-semibold text-xl mb-2">Socials</h2>
+              <div class="flex items-center gap-3">
+                <a href="#" class="text-blue-700 text-xl"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="text-cyan-600 text-xl"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" class="text-blue-700 text-xl"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="text-pink-700 text-xl"><i class="fa-brands fa-instagram"></i></a>
+              </div>
+             </div>
+          </div>
+
+          
+        </div>
+        
+       </footer>
+
+         <div class="w-full bg-[#d5d6d6] flex items-center justify-center">
+        <!-- Second Foot -->
+           <div class="max-w-[1200px] mx-auto py-5 px-2">
+            <p class="text-center">Copyright 2025 <a href="#" class="text-[var(--secondary)]">EduBlink</a> | Developed By <a href="https://www.ireskitech.com" class="text-[var(--secondary)]" target="_blank">Ireskitech</a></p>
+           </div>
+       </div>
+
+
+    <script src="../assets/js/index.js" defer></script>
+    <script src="../assets/contactjs/contact.js" defer></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+
+
+  </body>
+</html>

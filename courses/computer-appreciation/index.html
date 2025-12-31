@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computer Appreciation - IT Training</title>
+    <link
+      rel="shortcut icon"
+      href="../../images/imgi_1_logo-dark.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="../../src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
+  </head>
+  <body>
+    <header class="z-50 w-full">
+      <!-- First Header -->
+      <div class="w-full bg-[var(--secondary)] hidden lg:block" id="black">
+        <div
+          class="flex items-center justify-between h-14 px-8 text-white max-w-[1200px] mx-auto"
+        >
+          <!-- First Header Left -->
+          <div class="flex items-center">
+            <div class="border-r-[1px] border-gray-400 px-4">
+              <i
+                class="fa-solid fa-phone text-[var(--primary)] text-[16px]"
+              ></i>
+              <span>Call: 123 4567 8901</span>
+            </div>
+            <div class="border-l-[1px] border-gray-400 px-4">
+              <i
+                class="fa-solid fa-envelope text-[var(--primary)] text-[16px]"
+              ></i>
+              <span>Email: info@gmail.com</span>
+            </div>
+          </div>
+          <!-- First Header Right -->
+          <div class="first-header-right">
+            <a href="#" class="py-3.5 px-12 flex items-center gap-3 text-lg">
+              <div
+                class="bg-[#25D366] h-8 w-8 p-4 flex items-center justify-center rounded-full"
+              >
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              Whatsapp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Second Header -->
+      <!-- Laptop Second Header -->
+      <div
+        class="fixed z-50 hidden lg:block w-full bg-white shadow-md shadow-gray-400 transition-all duration-700 ease-in-out"
+        id="white"
+      >
+        <div
+          class="flex items-center justify-between max-w-[1200px] mx-auto px-8 py-3"
+        >
+          <!-- Logo -->
+          <a href="/"><img src="../../images/imgi_1_logo-dark.png" alt="" /></a>
+          <!-- Menu -->
+          <nav>
+            <ul class="flex items-center gap-8">
+              <li>
+                <a
+                  href="/"
+                  class="men font-semibold hover:text-[var(--primary)] text-[var(--secondary)]"
+                  >Home</a
+                >
+              </li>
+              <li class="relative z-50">
+                <a
+                  href="/about/"
+                  class="men font-semibold hover:text-[var(--primary)] text-[var(--secondary)] transition-all duration-500 ease-in-out"
+                  >About</a
+                >
+              </li>
+              <li class="relative" id="courses">
+                <a
+                  href="/courses/"
+                  class="men font-semibold transition-all duration-500 ease-in-out"
+                  >Courses <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul
+                  id="course-list"
+                  class="absolute top-[45px] left-[-50px] w-[300px] p-3.5 rounded-md shadow-sm shadow-gray-300 bg-white flex flex-col gap-3"
+                >
+                  <li id="data-course" class="group cursor-pointer">
+                    <a
+                      href="/courses/data-analysis"
+                      aria-disabled="true"
+                      class="co group-hover:text-[var(--primary)] text-[var(--secondary)] font-semibold"
+                      >Data Analysis <i class="fa-solid fa-chevron-left"></i
+                    ></a>
+
+                    <ul
+                      id="data-course-list"
+                      class="absolute top-[45px] left-[-50px] w-[300px] p-3.5 rounded-md shadow-sm shadow-gray-300 bg-white flex flex-col gap-3"
+                    >
+                      <li>
+                        <a
+                          href="/courses/data-analysis/excel-powerbi"
+                          class="co hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                          >Excel & Power Bi</a
+                        >
+                      </li>
+                      <li>
+                        <a
+                          href="/courses/data-analysis/sql-tableau"
+                          class="co hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                          >Sql & Tableau</a
+                        >
+                      </li>
+                      <li>
+                        <a
+                          href="/courses/data-analysis/data-python"
+                          class="co hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                          >Python</a
+                        >
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/web-design/"
+                      class="co hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Web Design</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/frontend-development/"
+                      class="co hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Frontend Web Development</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/backend-development/"
+                      class="co hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Backend Web Development</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/graphics-design/"
+                      class="co hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Graphics Design</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/cybersecurity/"
+                      class="co hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Cybersecurity</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/virtual-assistant/"
+                      class="co hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Virtual Assistance</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/computer-appreciation/"
+                      class="co font-semibold transition-all duration-500 ease-in-out"
+                      >Computer Appreciation</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/uiux-design/"
+                      class="co hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >UI/UX Design</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="relative z-50">
+                <a
+                  href="/contact/"
+                  class="men hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <!-- Mobile Second Header -->
+      <div
+        class="w-full block lg:hidden shadow-md shadow-gray-600 bg-white fixed z-50"
+      >
+        <div
+          class="flex items-center justify-between max-w-[1200px] mx-auto px-8 py-3"
+        >
+          <a href="/"><img src="../../images/imgi_1_logo-dark.png" alt="" /></a>
+          <button class="text-2xl text-[var(--secondary)]">
+            <i class="fa-solid fa-bars" id="bar-menu"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <aside class="transition-all duration-900 ease-in-out">
+          <div
+            class="fixed top-0 bottom-0 left-0 right-0 bg-[#000000ae] dark"
+            id="dark"
+          ></div>
+          <div class="fixed top-0 bottom-0 w-[80%] bg-white overflow-y-scroll">
+            <div
+              class="p-5 flex items-center justify-between border-b-[1px] border-gray-300"
+            >
+              <a href="/"
+                ><img src="../../images/imgi_1_logo-dark.png" alt=""
+              /></a>
+              <button id="x"><i class="fa-solid fa-x"></i></button>
+            </div>
+            <!-- Menu Items -->
+            <nav class="p-3 flex flex-col gap-4">
+              <a
+                href="/"
+                class="menm border-b-[1px] border-gray-300 py-2 font-semibold text-[var(--secondary)]"
+                >Home</a
+              >
+              <a
+                href="/about/"
+                class="menm border-b-[1px] border-gray-300 py-2 font-semibold text-[var(--secondary)]"
+                >About</a
+              >
+              <ul
+                class="flex justify-between items-center border-b-[1px] border-gray-300"
+              >
+                <a href="/courses/" class="group menm py-2 font-semibold"
+                  >Courses</a
+                >
+                <i id="course-drop" class="fa-solid fa-chevron-down"></i>
+              </ul>
+              <ul id="course-drop-content" class="hidden gap-5">
+                <li id="data-course" class="flex justify-between items-center">
+                  <a
+                    href="/courses/data-analysis"
+                    aria-disabled="true"
+                    class="com text-[var(--secondary)] font-semibold"
+                    >Data Analysis</a
+                  >
+                  <i id="data-drop" class="fa-solid fa-chevron-down"></i>
+                </li>
+                <ul
+                  id="data-drop-content"
+                  class="hidden gap-3 border-b-2 border-gray-300 pb-4"
+                >
+                  <li>
+                    <a
+                      href="/courses/data-analysis/excel-powerbi"
+                      class="com hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Excel & Power Bi</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/data-analysis/sql-tableau"
+                      class="com hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Sql & Tableau</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/data-analysis/data-python"
+                      class="com hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Python</a
+                    >
+                  </li>
+                </ul>
+                <li>
+                  <a
+                    href="/courses/web-design/"
+                    class="com hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                    >Web Design</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/courses/frontend-development/"
+                    class="com hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                    >Frontend Web Development</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/courses/backend-development/"
+                    class="com hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                    >Backend Web Development</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/courses/graphics-design/"
+                    class="com font-semibold transition-all duration-500 ease-in-out"
+                    >Graphics Design</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/courses/cybersecurity/"
+                    class="com hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                    >Cybersecurity</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/courses/virtual-assistant/"
+                    class="com hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                    >Virtual Assistance</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/courses/computer-appreciation/"
+                    class="com font-semibold transition-all duration-500 ease-in-out"
+                    >Computer Appreciation</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/courses/uiux-design/"
+                    class="com hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                    >UI/UX Design</a
+                  >
+                </li>
+              </ul>
+              <a
+                href="/contact/"
+                class="menm border-b-[1px] border-gray-300 py-2 text-[var(--secondary)] font-semibold"
+                >Contact</a
+              >
+            </nav>
+          </div>
+        </aside>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="w-full bg-[var(--bg)] h-auto lg:h-[100vh]">
+      <div class="max-w-[1200px] mx-auto py-28 px-5">
+        <h3 class="text-black mt-6 relative -top-[35px]">
+          <a href="/" class="text-black hover:text-[var(--primary)]">Home</a>
+          <i class="fa-solid fa-chevron-right text-[var(--primary)]"></i>
+          <a href="/courses" class="text-black hover:text-[var(--primary)]"
+            >Courses</a
+          >
+          <i class="fa-solid fa-chevron-right text-[var(--primary)]"></i>
+          <span class="font-semibold text-[var(--secondary)]"
+            >Computer Appreciation</span
+          >
+        </h3>
+
+        <img
+          src="../../images/Untitled_design__45_-removebg-preview.png"
+          alt=""
+          class="absolute top-2 left-[600px] hidden lg:block z-10"
+        />
+        <div class="flex flex-col lg:flex-row items-start justify-between">
+          <div class="w-full lg:w-[50%]">
+            <h4 class="font-semibold text-gray-500 text-[13px] py-5">
+              COMPUTER APPRECIATION
+            </h4>
+            <h1
+              class="text-[var(--secondary)] text-2xl lg:text-5xl font-bold lg:leading-16 pb-4"
+            >
+              Master
+              <span class="text-[var(--primary)]"
+                >Essential Computer Skills</span
+              >
+              for Work and Productivity
+            </h1>
+            <p class="text-xl my-4">
+              In this course, you’ll learn how to confidently use computers and
+              Microsoft Office tools to create documents, analyze data, and
+              deliver professional presentations.
+            </p>
+          </div>
+          <div
+            class="w-full md:w-[480px] lg:w-[370px] bg-white p-4 rounded-lg flex flex-col items-start shadow z-20"
+          >
+            <img
+              src="../../images/microsoft.png"
+              alt=""
+              class="w-full lg:w-[350px] rounded-lg bg-gray-100"
+            />
+            <h2 class="my-5 text-xl font-semibold text-[var(--secondary)]">
+              Course Includes:
+            </h2>
+            <div
+              class="flex items-center justify-between border-b-[1px] border-gray-400 w-full py-3"
+            >
+              <p>
+                <i class="fa-solid fa-money-bill text-[var(--primary)]"></i>
+                Price
+              </p>
+              <h4 class="text-black font-semibold text-lg">₦30,000</h4>
+            </div>
+            <div
+              class="flex items-center justify-between border-b-[1px] border-gray-400 w-full py-3"
+            >
+              <p>
+                <i class="fa-regular fa-clock text-[var(--primary)]"></i>
+                Duration
+              </p>
+              <h4 class="text-black font-semibold text-lg">3 Weeks</h4>
+            </div>
+            <div
+              class="flex items-center justify-between border-b-[1px] border-gray-400 w-full py-3"
+            >
+              <p>
+                <i class="fa-regular fa-calendar text-[var(--primary)]"></i>
+                Days
+              </p>
+              <h4 class="text-black font-semibold text-lg">Mon, Wed & Fri</h4>
+            </div>
+            <div
+              class="flex items-center justify-between border-b-[1px] border-gray-400 w-full py-3"
+            >
+              <p>
+                <i class="fa-solid fa-globe text-[var(--primary)]"></i> Language
+              </p>
+              <h4 class="text-black font-semibold text-lg">English</h4>
+            </div>
+            <div
+              class="flex items-center justify-between border-b-[1px] border-gray-400 w-full py-3"
+            >
+              <p>
+                <i class="fa-solid fa-landmark text-[var(--primary)]"></i> Class
+              </p>
+              <h4 class="text-black font-semibold text-lg">
+                Physical / Online
+              </h4>
+            </div>
+            <div
+              class="flex items-center justify-between border-b-[1px] border-gray-400 w-full py-3 mb-6"
+            >
+              <p>
+                <i class="fa-solid fa-award text-[var(--primary)]"></i>
+                Certificate
+              </p>
+              <h4 class="text-black font-semibold text-lg">Yes</h4>
+            </div>
+            <a
+              href="#"
+              class="relative left-[50%] translate-x-[-50%] bg-[var(--secondary)] hover:bg-[var(--primary)] transition-all duration-700 ease-in-out text-white py-2 px-5 rounded-sm"
+              >Register Now</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="w-full bg-white">
+      <div class="max-w-[1200px] mx-auto pt-16 pb-4 px-4">
+        <!-- Tabs -->
+        <div
+          class="flex items-center justify-center gap-16 py-3 border-b-2 border-gray-300 w-full lg:w-[60%] relative px-3"
+        >
+          <button
+            class="tab active cursor-pointer text-md lg:text-lg font-semibold text-gray-400 w-[90px] lg:w-[120px]"
+            data-tab="overview"
+          >
+            Overview
+          </button>
+          <button
+            class="tab cursor-pointer text-md lg:text-lg font-semibold text-gray-400 w-[90px] lg:w-[120px]"
+            data-tab="curriculum"
+          >
+            Curriculum
+          </button>
+          <button
+            class="tab cursor-pointer text-md lg:text-lg font-semibold text-gray-400 w-[90px] lg:w-[120px]"
+            data-tab="instructor"
+          >
+            Instructors
+          </button>
+        </div>
+        <!-- Tabs Content -->
+        <div class="w-full lg:w-[60%] py-10">
+          <!-- Overview -->
+          <div id="overview" class="tab-content">
+            <h1 class="text-3xl font-semibold my-4 text-[var(--secondary)]">
+              Course Description
+            </h1>
+            <p class="my-5 text-gray-600 text-[17px]">
+              This course is designed to help beginners understand computers and
+              use Microsoft Office applications effectively for daily tasks and
+              professional work.
+            </p>
+            <p class="my-5 text-gray-600 text-[17px]">
+              This course focuses on practical, hands-on exercises that prepare
+              you for both academic and workplace tasks, ensuring you can use
+              computers efficiently and effectively in everyday situations.
+            </p>
+            <h2 class="text-xl font-semibold my-4 text-[var(--secondary)]">
+              What You'll Learn?
+            </h2>
+            <ul class="space-y-3 text-gray-600 mb-4">
+              <li>✔️ Computer fundamentals</li>
+              <li>✔️ Microsoft Word</li>
+              <li>✔️ Microsoft Excel</li>
+              <li>✔️ Microsoft PowerPoint</li>
+              <li>✔️ Productivity Skills</li>
+            </ul>
+            <h2 class="text-xl font-semibold my-4 text-[var(--secondary)]">
+              Final Outcome
+            </h2>
+            <p class="my-5 text-gray-600 text-[17px]">
+              By the end of this course, you’ll be able to confidently use
+              computers and Microsoft Office applications to create documents,
+              analyze data, and deliver professional presentations for work and
+              everyday tasks.
+            </p>
+          </div>
+          <!-- Curriculum -->
+          <div id="curriculum" class="hidden tab-content">
+            <details class="my-5">
+              <summary class="font-semibold text-[var(--secondary)]">
+                Module 1: Foundation & Word Processing
+              </summary>
+              <p class="py-3 my-6 border-b-2 border-gray-300">
+                <i class="fa-regular fa-note-sticky"></i> What is Microsoft Word
+                and its uses.
+              </p>
+              <p class="py-3 my-6 border-b-2 border-gray-300">
+                <i class="fa-regular fa-note-sticky"></i>
+                <b class="font-medium">Basic Text Entry & Editing:</b> <br />o
+                Typing text <br />o Selecting text (mouse & keyboard) <br />o
+                Cut, Copy, Paste, Undo & Redo <br />o Spelling & Grammar check
+              </p>
+              <p class="py-3 my-6 border-b-2 border-gray-300">
+                <i class="fa-regular fa-note-sticky"></i>
+                <b class="font-medium">Formatting Text & Paragraphs:</b> <br />
+                o Font type, size, and color <br />o Bold, Italic, Underline
+                <br />o Line spacing <br />o Bullets and numbering <br />o Clear
+                formatting
+              </p>
+              <p class="py-3 my-6 border-b-2 border-gray-300">
+                <i class="fa-regular fa-note-sticky"></i>
+                <b class="font-medium">Page Layout & Insert Tools:</b> <br />
+                o Margins, orientation (portrait/landscape)
+                <br />o Page size <br />o Headers & Footers <br />o Page numbers
+              </p>
+            </details>
+            <details class="my-5">
+              <summary class="font-semibold text-[var(--secondary)]">
+                Module 2: Visual Communication & Organization (PowerPoint Focus)
+              </summary>
+              <p class="py-3 my-6 border-b-2 border-gray-300">
+                <i class="fa-regular fa-note-sticky"></i>
+                <b class="font-medium"
+                  >Open PowerPoint vs. Word → Compare interfaces. Working with
+                  Slides:</b
+                >
+                <br />o Slide layouts <br />o Adding, duplicating, and deleting
+                slides <br />o Changing slide layout <br />o Using sections
+              </p>
+              <p class="py-3 my-6 border-b-2 border-gray-300">
+                <i class="fa-regular fa-note-sticky"></i>
+                <b class="font-medium">Text & Content Formatting:</b> <br />
+                o Adding and editing text <br />o Text formatting Paragraph
+                alignment <br />o Bullets and numbering <br />o Using text boxes
+                <br />
+              </p>
+              <p class="py-3 my-6 border-b-2 border-gray-300">
+                <i class="fa-regular fa-note-sticky"></i>
+                <b class="font-medium"
+                  >Transitions, Animations & Presentation:</b
+                >
+                <br />
+                o Slide transitions
+                <br />o Animations (basic effects) <br />o Slide show settings
+                <br />o Presenter view <br />o Rehearse timings <br />o Printing
+                slides and notes <br />o Saving presentation as PDF or video
+              </p>
+            </details>
+            <details class="my-5">
+              <summary class="font-semibold text-[var(--secondary)]">
+                Module 3: Understanding Data Through Excel
+              </summary>
+              <p class="py-3 my-6 border-b-2 border-gray-300">
+                <i class="fa-regular fa-note-sticky"></i>
+                <b class="font-medium">Basic Cell Operations & Formatting:</b>
+                <br />o Editing cell contents <br />o Cut, Copy, Paste <br />o
+                AutoFill feature <br />o Adjusting column width and row height
+                <br />o Cell formatting
+              </p>
+              <p class="py-3 my-6 border-b-2 border-gray-300">
+                <i class="fa-regular fa-note-sticky"></i>
+                <b class="font-medium">Formulas & Basic Functions:</b> <br />
+                o Understanding formulas and the equal (=) sign <br />o Basic
+                functions: SUM, AVERAGE, MIN, MAX, COUNT
+              </p>
+              <p class="py-3 my-6 border-b-2 border-gray-300">
+                <i class="fa-regular fa-note-sticky"></i>
+                <b class="font-medium">Data Management & Analysis:</b>
+                <br />
+                o Sorting data
+                <br />o Filtering data <br />o Format as Table <br />o
+                Conditional Formatting <br />o Freezing rows and columns
+              </p>
+            </details>
+          </div>
+          <!-- Instructors -->
+          <div id="instructor" class="hidden tab-content">
+            <div
+              class="flex flex-col lg:flex-row items-start lg:items-center gap-9"
+            >
+              <img
+                src="../../images/blaq.jpg"
+                alt=""
+                class="w-[90%] lg:w-[180px] rounded-md"
+              />
+              <div>
+                <h3 class="font-semibold text-xl mb-2">Douglas Obum</h3>
+                <h6 class="text-gray-400 font-semibold mb-4">
+                  Graphics Designer
+                </h6>
+                <p class="text-gray-400 mb-7">Founder of Blaq_Empire</p>
+                <div class="flex items-center gap-5">
+                  <a
+                    href="#"
+                    class="text-gray-400 hover:bg-[var(--primary)] hover:text-white hover:border-[var(--primary)] transition-all duration-700 ease-in-out p-4 border-2 rounded-full h-[25px] w-[25px] flex items-center justify-center"
+                    ><i class="fa-brands fa-facebook-f"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="text-gray-400 hover:bg-[var(--primary)] hover:text-white hover:border-[var(--primary)] transition-all duration-700 ease-in-out p-4 border-2 rounded-full h-[25px] w-[25px] flex items-center justify-center"
+                    ><i class="fa-brands fa-x-twitter"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="text-gray-400 hover:bg-[var(--primary)] hover:text-white hover:border-[var(--primary)] transition-all duration-700 ease-in-out p-4 border-2 rounded-full h-[25px] w-[25px] flex items-center justify-center"
+                    ><i class="fa-brands fa-linkedin-in"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses You May Like -->
+    <!-- Courses Section -->
+    <section class="w-full bg-white">
+      <div
+        class="max-w-[1200px] mx-auto px-2 lg:px-5 py-32 flex flex-col items-center justify-between"
+      >
+        <!-- Courses -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-5 gap-y-24"
+        >
+          <!-- Course -->
+          <div
+            class="bg-white px-4 lg:px-6 rounded-md shadow-md shadow-gray-300"
+          >
+            <div class="mt-[-50px] overflow-hidden rounded-lg">
+              <img
+                src="../../images/data.png"
+                alt=""
+                class="hover:scale-110 h-full w-full transition-all duration-700 ease-in-out rounded-lg"
+              />
+            </div>
+            <h2 class="text-xl font-semibold mt-6 mb-2">Data Analysis</h2>
+            <p class="text-gray-500 text-lg mb-3">
+              Learn how to collect, analyze, and interpret data to uncover
+              insights that drive smart decisions.
+            </p>
+            <div
+              class="mt-5 mb-9 grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-0 items-center"
+            >
+              <span class="font-semibold text-[14px]"
+                ><i class="fa-regular fa-clock text-[var(--primary)]"></i> 12
+                Weeks</span
+              >
+              <span class="text-[16px] font-semibold">₦300,000</span>
+              <a
+                href="/courses/data-analysis"
+                class="bg-[var(--secondary)] hover:bg-[var(--primary)] transition-all duration-500 ease-in-out text-[13px] font-semibold text-[#E6E6E6] py-[8px] px-2 rounded-md w-[105px] md:w-full lg:w-full"
+                >Learn More <i class="fa-solid fa-chevron-right"></i
+              ></a>
+            </div>
+          </div>
+          <!-- Course -->
+          <div
+            class="bg-white px-4 lg:px-6 rounded-md shadow-md shadow-gray-300"
+          >
+            <div class="mt-[-50px] overflow-hidden rounded-lg">
+              <img
+                src="../../images/frontend.png"
+                alt=""
+                class="hover:scale-110 h-full w-full transition-all duration-700 ease-in-out rounded-lg"
+              />
+            </div>
+            <h2 class="text-xl font-semibold mt-6 mb-2">
+              Frontend Development
+            </h2>
+            <p class="text-gray-500 text-lg mb-3">
+              Learn how to create beautiful, responsive, and interactive
+              websites using modern frontend tools.
+            </p>
+            <div
+              class="mt-5 mb-9 grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-0 items-center"
+            >
+              <span class="font-semibold text-[14px]"
+                ><i class="fa-regular fa-clock text-[var(--primary)]"></i> 10
+                Weeks</span
+              >
+              <span class="text-[16px] font-semibold">₦120,000</span>
+              <a
+                href="/courses/frontend-development/"
+                class="bg-[var(--secondary)] hover:bg-[var(--primary)] transition-all duration-500 ease-in-out text-[13px] font-semibold text-[#E6E6E6] py-[8px] px-2 rounded-md w-[105px] md:w-full"
+                >Learn More <i class="fa-solid fa-chevron-right"></i
+              ></a>
+            </div>
+          </div>
+          <!-- Course -->
+          <div
+            class="bg-white px-4 lg:px-6 rounded-md shadow-md shadow-gray-300"
+          >
+            <div class="mt-[-50px] overflow-hidden rounded-lg">
+              <img
+                src="../../images/webdesign.png"
+                alt=""
+                class="hover:scale-110 h-full w-full transition-all duration-700 ease-in-out rounded-lg"
+              />
+            </div>
+            <h2 class="text-xl font-semibold mt-6 mb-2">Web Design</h2>
+            <p class="text-gray-500 text-lg mb-3">
+              Learn how to design visually appealing, user-friendly websites
+              using modern layouts, colors, and design principles.
+            </p>
+            <div
+              class="mt-5 mb-9 grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-0 items-center"
+            >
+              <span class="font-semibold text-[14px]"
+                ><i class="fa-regular fa-clock text-[var(--primary)]"></i> 3
+                Weeks</span
+              >
+              <span class="text-[16px] font-semibold">₦40,000</span>
+              <a
+                href="/courses/web-design"
+                class="bg-[var(--secondary)] hover:bg-[var(--primary)] transition-all duration-500 ease-in-out text-[13px] font-semibold text-[#E6E6E6] py-[8px] px-2 rounded-md w-[105px] md:w-full"
+                >Learn More <i class="fa-solid fa-chevron-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="w-full">
+      <div
+        class="max-w-[1200px] mx-auto py-20 lg:px-5 flex items-center justify-center -mt-20 -mb-36"
+      >
+        <div
+          class="w-[95%] lg:w-[80%] bg-[url('../images/imgi_56_cta-bg-imgae-07.png')] bg-[var(--secondary)] bg-cover bg-center bg-blend-lighten h-[400px] lg:h-[250px] py-[150px] rounded-lg flex flex-col items-center justify-center mb-32"
+        >
+          <div
+            class="flex flex-col lg:flex-row items-center justify-center gap-7"
+          >
+            <!-- Mail -->
+            <div class="text-white">
+              <h6 class="text-center lg:text-right text-2xl">Get In Touch</h6>
+              <h1 class="text-3xl font-semibold">info@gmail.com</h1>
+            </div>
+            <!-- Or -->
+            <h2
+              class="text-[var(--secondary)] bg-white h-[20px] w-[20px] p-7 rounded-full flex items-center justify-center font-semibold"
+            >
+              Or
+            </h2>
+            <!-- Call -->
+            <div class="text-white">
+              <h6 class="text-center lg:text-left text-2xl">Call</h6>
+              <h1 class="text-3xl font-semibold">+234 906 835 1922</h1>
+            </div>
+          </div>
+          <a
+            href="/contact"
+            class="mt-8 bg-[var(--primary)] px-7 py-3 text-white rounded-sm relative lg:left-[-20px]"
+            >Contact Us</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="w-full bg-[var(--bg)]">
+      <div
+        class="max-w-[1200px] mx-auto px-4 py-11 lg:py-24 flex flex-col items-center justify-center"
+      >
+        <div
+          class="flex flex-col lg:flex-row items-start justify-center gap-7 mt-7"
+        >
+          <!-- foot1 -->
+          <div class="w-full lg:w-[45%]">
+            <a href="/"><img src="../../images/imgi_1_logo-dark.png" /></a>
+            <p class="text-lg my-2">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Non aut
+              illo corporis?
+            </p>
+            <span class="flex items-center gap-2 text-lg"
+              ><p class="font-semibold">Location:</p>
+              No 5 Preston Close, licester.</span
+            >
+            <p class="text-lg">
+              <span class="font-semibold">Call:</span> +234 906 835 1922
+            </p>
+            <p class="text-lg">
+              <span class="font-semibold">Email:</span> info@gmail.com
+            </p>
+          </div>
+          <!-- foot2 -->
+          <div class="w-full lg:w-[25%] list-none flex flex-col gap-2">
+            <h2 class="font-semibold text-xl mb-2">Pages</h2>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/courses">Courses</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </div>
+          <!-- foot3 -->
+          <div class="w-full lg:w-[25%] list-none flex flex-col gap-2">
+            <h2 class="font-semibold text-xl mb-2">Courses</h2>
+            <li><a href="/courses/data-analysis">Data Analysis</a></li>
+            <li>
+              <a href="/courses/frontend-development">Frontend Development</a>
+            </li>
+            <li><a href="/courses/graphics-design">Graphics Design</a></li>
+            <li><a href="/courses/cybersecurity">Cybersecurity</a></li>
+          </div>
+          <!-- foot4 -->
+          <div class="w-full lg:w-[25%] list-none flex flex-col gap-2">
+            <h2 class="font-semibold text-xl mb-2">Socials</h2>
+            <div class="flex items-center gap-3">
+              <a href="#" class="text-blue-700 text-xl"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" class="text-cyan-600 text-xl"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a href="#" class="text-blue-700 text-xl"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="#" class="text-pink-700 text-xl"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="w-full bg-[#d5d6d6] flex items-center justify-center">
+      <!-- Second Foot -->
+      <div class="max-w-[1200px] mx-auto py-5 px-2">
+        <p class="text-center">
+          Copyright 2025
+          <a href="#" class="text-[var(--secondary)]">EduBlink</a> | Developed
+          By
+          <a
+            href="https://www.ireskitech.com"
+            class="text-[var(--secondary)]"
+            target="_blank"
+            >Ireskitech</a
+          >
+        </p>
+      </div>
+    </div>
+
+    <div id="loader">
+      <div class="spinner"></div>
+      <p class="dotter"></p>
+    </div>
+
+    <script src="../../assets/js/index.js" defer></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Courses Page - IT Training</title>
+    <link
+      rel="shortcut icon"
+      href="../images/imgi_1_logo-dark.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="../src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
+  </head>
+  <body>
+    <header class="z-50 w-full">
+      <!-- First Header -->
+      <div class="w-full bg-[var(--secondary)] hidden lg:block" id="black">
+        <div
+          class="flex items-center justify-between h-14 px-8 text-white max-w-[1200px] mx-auto"
+        >
+          <!-- First Header Left -->
+          <div class="flex items-center">
+            <div class="border-r-[1px] border-gray-400 px-4">
+              <i class="fa-solid fa-phone text-[var(--primary)] text-[16px]"></i>
+              <span>Call: 123 4567 8901</span>
+            </div>
+            <div class="border-l-[1px] border-gray-400 px-4">
+              <i class="fa-solid fa-envelope text-[var(--primary)] text-[16px]"></i>
+              <span>Email: info@gmail.com</span>
+            </div>
+          </div>
+          <!-- First Header Right -->
+          <div class="first-header-right">
+            <a
+              href="#"
+              class="py-3.5 px-12 flex items-center gap-3 text-lg"
+              >
+              <div class="bg-[#25D366] h-8 w-8 p-4 flex items-center justify-center rounded-full">
+
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>Whatsapp
+            </a>
+          </div>
+        </div>
+      </div>
+      
+
+      <!-- Second Header -->
+      <!-- Laptop Second Header -->
+      <div class="fixed z-50 hidden lg:block w-full bg-white shadow-md shadow-gray-400 transition-all duration-700 ease-in-out" id="white">
+        <div
+          class="flex items-center justify-between max-w-[1200px] mx-auto px-8 py-3"
+        >
+          <!-- Logo -->
+          <a href="/"><img src="../images/imgi_1_logo-dark.png" alt="" /></a>
+          <!-- Menu -->
+          <nav>
+            <ul class="flex items-center gap-8">
+              <li><a href="/" class="men font-semibold hover:text-[var(--primary)] text-[var(--secondary)]">Home</a></li>
+              <li class="relative z-50">
+                <a
+                  href="/about/"
+                  class="men font-semibold hover:text-[var(--primary)] text-[var(--secondary)] transition-all duration-500 ease-in-out"
+                  >About</a
+                >
+              </li>
+              <li class="relative" id="courses">
+                <a
+                  href="/courses/"
+                  class="men font-semibold transition-all duration-500 ease-in-out"
+                  >Courses <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul
+                  id="course-list"
+                  class="absolute top-[45px] left-[-50px] w-[300px] p-3.5 rounded-md shadow-sm shadow-gray-300 bg-white flex flex-col gap-3"
+                >
+                  <li id="data-course" class="group cursor-pointer">
+                    <a href="/courses/data-analysis" aria-disabled="true" class="group-hover:text-[var(--primary)] text-[var(--secondary)] font-semibold">Data Analysis <i class="fa-solid fa-chevron-left"></i></a>
+
+                    <ul id="data-course-list" class="absolute top-[45px] left-[-50px] w-[300px] p-3.5 rounded-md shadow-sm shadow-gray-300 bg-white flex flex-col gap-3">
+                      <li><a href="/courses/data-analysis/excel-powerbi" class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out">Excel & Power Bi</a></li>
+                      <li><a href="/courses/data-analysis/sql-tableau" class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out">Sql & Tableau</a></li>
+                      <li><a href="/courses/data-analysis/data-python" class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out">Python</a></li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/web-design/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Web Design</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/frontend-development/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Frontend Web Development</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/backend-development/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Backend Web Development</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/graphics-design/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Graphics Design</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/cybersecurity/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Cybersecurity</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/virtual-assistant/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Virtual Assistance</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/computer-appreciation/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Computer Appreciation</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/uiux-design/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >UI/UX Design</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="relative z-50">
+                <a
+                  href="/contact/"
+                  class="men hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <!-- Mobile Second Header -->
+      <div class="w-full block lg:hidden shadow-md shadow-gray-600 bg-white fixed z-50">
+        <div
+          class="flex items-center justify-between max-w-[1200px] mx-auto px-8 py-3"
+        >
+          <a href="/"><img src="../images/imgi_1_logo-dark.png" alt="" /></a>
+          <button class="text-2xl text-[var(--secondary)]"><i class="fa-solid fa-bars" id="bar-menu"></i></button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <aside class="transition-all duration-900 ease-in-out">
+           <div class="fixed top-0 bottom-0 left-0 right-0 bg-[#000000ae] dark" id="dark"></div>
+         <div class="fixed top-0 bottom-0 w-[80%] bg-white overflow-y-scroll">
+          <div class="p-5 flex items-center justify-between border-b-[1px] border-gray-300">
+            <a href="/"><img src="../images/imgi_1_logo-dark.png" alt=""></a>
+            <button id="x"><i class="fa-solid fa-x"></i></button>
+          </div>
+          <!-- Menu Items -->
+           <nav class="p-3 flex flex-col gap-4">
+            <a href="/" class="men border-b-[1px] border-gray-300 py-2 font-semibold text-[var(--secondary)]">Home</a>
+            <a href="/about/" class="men border-b-[1px] border-gray-300 py-2 font-semibold text-[var(--secondary)]">About</a>
+            <ul class="flex justify-between items-center border-b-[1px] border-gray-300">
+              <a href="/courses/" class="group men py-2 font-semibold">Courses</a> <i id="course-drop" class="fa-solid fa-chevron-down"></i>
+            </ul>
+            <ul id="course-drop-content" class="hidden gap-5">
+               <li id="data-course" class="flex justify-between items-center">
+                    <a href="/courses/data-analysis" aria-disabled="true" class="text-[var(--secondary)] font-semibold">Data Analysis</a> <i id="data-drop" class="fa-solid fa-chevron-down"></i>
+                  </li>
+                  <ul id="data-drop-content" class="hidden gap-3 border-b-2 border-gray-300 pb-4">
+                      <li><a href="/courses/data-analysis/excel-powerbi" class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out">Excel & Power Bi</a></li>
+                      <li><a href="/courses/data-analysis/sql-tableau" class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out">Sql & Tableau</a></li>
+                      <li><a href="/courses/data-analysis/data-python" class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out">Python</a></li>
+                    </ul>
+                  <li>
+                    <a
+                      href="/courses/web-design/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Web Design</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/frontend-development/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Frontend Web Development</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/backend-development/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Backend Web Development</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/graphics-design/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Graphics Design</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/cybersecurity/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Cybersecurity</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/virtual-assistant/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Virtual Assistance</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/computer-appreciation/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >Computer Appreciation</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/courses/uiux-design/"
+                      class="hover:text-[var(--primary)] text-[var(--secondary)] font-semibold transition-all duration-500 ease-in-out"
+                      >UI/UX Design</a
+                    >
+                  </li>
+              </ul>
+            <a href="/contact/" class="men border-b-[1px] border-gray-300 py-2 text-[var(--secondary)] font-semibold">Contact</a>
+           </nav>
+         </div>
+        </aside>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+     <section class="w-full bg-[var(--bg)] h-[300px] lg:h-[400px] flex items-center justify-center overflow-hidden">
+      <div class="max-w-[1200px] mx-auto flex flex-col items-center justify-center relative top-11">
+        <img src="../images/Untitled_design__45_-removebg-preview.png" alt="" class="box1 absolute -top-44 -left-96">
+        <img src="../images/Untitled_design__45_-removebg-preview.png" alt="" class="absolute top-2 left-[600px]">
+        <h1 class="text-[var(--secondary)] text-4xl lg:text-6xl font-bold">Our Courses</h1>
+        <h3 class="text-[var(--secondary)] mt-6"><a href="/" class="text-black hover:text-[var(--primary)]">Home</a> <i class="fa-solid fa-chevron-right text-[var(--primary)]"></i> <span class="font-semibold">Courses</span></h3>
+      </div>
+    </section>
+
+    <!-- Courses Section -->
+       <section class="w-full bg-white">
+        <div class="max-w-[1200px] mx-auto px-2 lg:px-5 py-32 flex flex-col items-center justify-between">
+
+          <!-- Courses -->
+           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-5 gap-y-24">
+            <!-- Course -->
+             <div class="bg-white px-4 lg:px-6 rounded-md shadow-md shadow-gray-300">
+              <div class="mt-[-50px] overflow-hidden rounded-lg">
+                <img src="../images/data.png" alt="" class="hover:scale-110 h-full w-full transition-all duration-700 ease-in-out rounded-lg">
+              </div>
+              <h2 class="text-xl font-semibold mt-6 mb-2">Data Analysis</h2>
+              <p class="text-gray-500 text-lg mb-3">Learn how to collect, analyze, and interpret data to uncover insights that drive smart decisions.</p>
+              <div class="mt-5 mb-9 grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-0 items-center">
+                <span class="font-semibold text-[14px]"><i class="fa-regular fa-clock text-[var(--primary)]"></i> 12 Weeks</span>
+                <span class="text-[16px] font-semibold">₦400,000</span>
+                <a href="/courses/data-analysis" class="bg-[var(--secondary)] hover:bg-[var(--primary)] transition-all duration-500 ease-in-out text-[13px] font-semibold text-[#E6E6E6] py-[8px] px-2 rounded-md w-[105px] md:w-full lg:w-full">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+              </div>
+             </div>
+            <!-- Course -->
+             <div class="bg-white px-4 lg:px-6 rounded-md shadow-md shadow-gray-300">
+              <div class="mt-[-50px] overflow-hidden rounded-lg">
+                <img src="../images/frontend.png" alt="" class="hover:scale-110 h-full w-full transition-all duration-700 ease-in-out rounded-lg">
+              </div>
+              <h2 class="text-xl font-semibold mt-6 mb-2">Frontend Development</h2>
+              <p class="text-gray-500 text-lg mb-3">Learn how to create beautiful, responsive, and interactive websites using modern frontend tools.</p>
+              <div class="mt-5 mb-9 grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-0 items-center">
+                <span class="font-semibold text-[14px]"><i class="fa-regular fa-clock text-[var(--primary)]"></i> 10 Weeks</span>
+                <span class="text-[16px] font-semibold">₦150,000</span>
+                <a href="/courses/frontend-development/" class="bg-[var(--secondary)] hover:bg-[var(--primary)] transition-all duration-500 ease-in-out text-[13px] font-semibold text-[#E6E6E6] py-[8px] px-2 rounded-md w-[105px] md:w-full">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+              </div>
+             </div>
+            <!-- Course -->
+             <div class="bg-white px-4 lg:px-6 rounded-md shadow-md shadow-gray-300">
+              <div class="mt-[-50px] overflow-hidden rounded-lg">
+                <img src="../images/webdesign.png" alt="" class="hover:scale-110 h-full w-full transition-all duration-700 ease-in-out rounded-lg">
+              </div>
+              <h2 class="text-xl font-semibold mt-6 mb-2">Web Design</h2>
+              <p class="text-gray-500 text-lg mb-3">Learn how to design visually appealing, user-friendly websites using modern layouts, colors, and design principles.</p>
+              <div class="mt-5 mb-9 grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-0 items-center">
+                <span class="font-semibold text-[14px]"><i class="fa-regular fa-clock text-[var(--primary)]"></i> 3 Weeks</span>
+                <span class="text-[16px] font-semibold">₦40,000</span>
+                <a href="/courses/web-design" class="bg-[var(--secondary)] hover:bg-[var(--primary)] transition-all duration-500 ease-in-out text-[13px] font-semibold text-[#E6E6E6] py-[8px] px-2 rounded-md w-[105px] md:w-full">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+              </div>
+             </div>
+            <!-- Course -->
+             <div class="bg-white px-4 lg:px-6 rounded-md shadow-md shadow-gray-300">
+              <div class="mt-[-50px] overflow-hidden rounded-lg">
+                <img src="../images/graphics.png" alt="" class="hover:scale-110 h-full w-full transition-all duration-700 ease-in-out rounded-lg">
+              </div>
+              <h2 class="text-xl font-semibold mt-6 mb-2">Graphics Design</h2>
+              <p class="text-gray-500 text-lg mb-3">Learn to design eye-catching visuals, logos, and marketing materials using industry-standard design tools.</p>
+              <div class="mt-5 mb-9 grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-0 items-center">
+                <span class="font-semibold text-[14px]"><i class="fa-regular fa-clock text-[var(--primary)]"></i> 6 Weeks</span>
+                <span class="text-[16px] font-semibold">₦70,000</span>
+                <a href="/courses/graphics-design" class="bg-[var(--secondary)] hover:bg-[var(--primary)] transition-all duration-500 ease-in-out text-[13px] font-semibold text-[#E6E6E6] py-[8px] px-2 rounded-md w-[105px] md:w-full">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+              </div>
+             </div>
+            <!-- Course -->
+             <div class="bg-white px-4 lg:px-6 rounded-md shadow-md shadow-gray-300">
+              <div class="mt-[-50px] overflow-hidden rounded-lg">
+                <img src="../images/cybersecurity.png" alt="" class="hover:scale-110 h-full w-full transition-all duration-700 ease-in-out rounded-lg">
+              </div>
+              <h2 class="text-xl font-semibold mt-6 mb-2">Cybersecurity</h2>
+              <p class="text-gray-500 text-lg mb-3">Understand how to protect systems, networks, and data from cyber threats using modern security techniques.</p>
+              <div class="mt-5 mb-9 grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-0 items-center">
+                <span class="font-semibold text-[14px]"><i class="fa-regular fa-clock text-[var(--primary)]"></i> 12 Weeks</span>
+                <span class="text-[16px] font-semibold">₦250,000</span>
+                <a href="/courses/cybersecurity" class="bg-[var(--secondary)] hover:bg-[var(--primary)] transition-all duration-500 ease-in-out text-[13px] font-semibold text-[#E6E6E6] py-[8px] px-2 rounded-md w-[105px] md:w-full">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+              </div>
+             </div>
+            <!-- Course -->
+             <div class="bg-white px-4 lg:px-6 rounded-md shadow-md shadow-gray-300">
+              <div class="mt-[-50px] overflow-hidden rounded-lg">
+                <img src="../images/backend.png" alt="" class="hover:scale-110 h-full w-full transition-all duration-700 ease-in-out rounded-lg">
+              </div>
+              <h2 class="text-xl font-semibold mt-6 mb-2">Backend Development</h2>
+              <p class="text-gray-500 text-lg mb-3">Build powerful server-side applications, manage databases, and create secure APIs that power real-world platforms.</p>
+              <div class="mt-5 mb-9 grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-0 items-center">
+                <span class="font-semibold text-[14px]"><i class="fa-regular fa-clock text-[var(--primary)]"></i> 12 Weeks</span>
+                <span class="text-[16px] font-semibold">₦200,000</span>
+                <a href="/courses/backend-development" class="bg-[var(--secondary)] hover:bg-[var(--primary)] transition-all duration-500 ease-in-out text-[13px] font-semibold text-[#E6E6E6] py-[8px] px-2 rounded-md w-[105px] md:w-full">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+              </div>
+             </div>
+            <!-- Course -->
+             <div class="bg-white px-4 lg:px-6 rounded-md shadow-md shadow-gray-300">
+              <div class="mt-[-50px] overflow-hidden rounded-lg">
+                <img src="../images/uiux design.png" alt="" class="hover:scale-110 h-full w-full transition-all duration-700 ease-in-out rounded-lg">
+              </div>
+              <h2 class="text-xl font-semibold mt-6 mb-2">UI/UX Design</h2>
+              <p class="text-gray-500 text-lg mb-3">Understand user research, wireframing, prototyping, and interface design principles to create experiences that meet user needs and business goals.</p>
+              <div class="mt-5 mb-9 grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-0 items-center">
+                <span class="font-semibold text-[14px]"><i class="fa-regular fa-clock text-[var(--primary)]"></i> 12 Weeks</span>
+                <span class="text-[16px] font-semibold">₦180,000</span>
+                <a href="/courses/backend-development" class="bg-[var(--secondary)] hover:bg-[var(--primary)] transition-all duration-500 ease-in-out text-[13px] font-semibold text-[#E6E6E6] py-[8px] px-2 rounded-md w-[105px] md:w-full">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+              </div>
+             </div>
+            <!-- Course -->
+             <div class="bg-white px-4 lg:px-6 rounded-md shadow-md shadow-gray-300">
+              <div class="mt-[-50px] overflow-hidden rounded-lg">
+                <img src="../images/microsoft office.png" alt="" class="hover:scale-110 h-full w-full transition-all duration-700 ease-in-out rounded-lg">
+              </div>
+              <h2 class="text-xl font-semibold mt-6 mb-2">Computer Appreciation</h2>
+              <p class="text-gray-500 text-lg mb-3">Gain hands-on experience with Microsoft Word, Excel, and PowerPoint, building essential skills for professional presentations, etc.</p>
+              <div class="mt-5 mb-9 grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-0 items-center">
+                <span class="font-semibold text-[14px]"><i class="fa-regular fa-clock text-[var(--primary)]"></i> 3 Weeks</span>
+                <span class="text-[16px] font-semibold">₦30,000</span>
+                <a href="/courses/backend-development" class="bg-[var(--secondary)] hover:bg-[var(--primary)] transition-all duration-500 ease-in-out text-[13px] font-semibold text-[#E6E6E6] py-[8px] px-2 rounded-md w-[105px] md:w-full">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+              </div>
+             </div>
+            <!-- Course -->
+             <div class="bg-white px-4 lg:px-6 rounded-md shadow-md shadow-gray-300">
+              <div class="mt-[-50px] overflow-hidden rounded-lg">
+                <img src="../images/virtual assistant.png" alt="" class="hover:scale-110 h-full w-full transition-all duration-700 ease-in-out rounded-lg">
+              </div>
+              <h2 class="text-xl font-semibold mt-6 mb-2">Virtual Assistance</h2>
+              <p class="text-gray-500 text-lg mb-3">Learn task management, communication tools, online research, scheduling, and client support skills required to assist businesses efficiently from anywhere.</p>
+              <div class="mt-5 mb-9 grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-0 items-center">
+                <span class="font-semibold text-[14px]"><i class="fa-regular fa-clock text-[var(--primary)]"></i> 12 Weeks</span>
+                <span class="text-[16px] font-semibold">₦180,000</span>
+                <a href="/courses/backend-development" class="bg-[var(--secondary)] hover:bg-[var(--primary)] transition-all duration-500 ease-in-out text-[13px] font-semibold text-[#E6E6E6] py-[8px] px-2 rounded-md w-[105px] md:w-full">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+              </div>
+             </div>
+           
+           </div>
+        </div>
+       </section>
+
+       <!-- Instructors Section  -->
+     <section class="w-full bg-[var(--bg)]">
+      <div class="max-w-[1200px] mx-auto px-4 py-12 flex flex-col items-center justify-center">
+          <h4 class="text-sm font-semibold mb-2 text-[#] text-[var(--ash)]">INSTRUCTORS</h4>
+          <h4 class="text-2xl lg:text-4xl text-[var(--secondary)] font-bold mb-12 text-center">Course Instructors</h4>
+          <!-- Laptop Instructors -->
+           <div class="hidden lg:grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 lg:gap-8">
+            <!-- Instructor -->
+            <div class="flex flex-col items-center justify-center">
+              <div class="group relative rounded-2xl overflow-hidden h-[350px] lg:h-[300px] w-[300px] lg:w-[250px] bg-[url('../images/imgi_29_team-01.webp')] bg-cover bg-center">
+                <!-- <img src="images/imgi_29_team-01.webp" alt="" class="h-full w-full rounded-2xl"> -->
+                <div class="absolute top-0 bottom-0 left-0 right-0 bg-[var(--bg)] translate-y-[500px] group-hover:translate-y-0 transition-all duration-700 ease-in-out p-4">
+                  <!-- Socials -->
+                  <div class="flex flex-col gap-2 items-end">
+                    <a href="#" class="text-white border-2 border-white rounded-full p-[3px] hover:bg-white hover:text-[var(--primary)] transition-all duration-700 ease-in-out"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="text-white border-2 border-white rounded-full p-[3px] hover:bg-white hover:text-[var(--primary)] transition-all duration-700 ease-in-out"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="text-white border-2 border-white rounded-full p-[3px] hover:bg-white hover:text-[var(--primary)] transition-all duration-700 ease-in-out"><i class="fa-brands fa-linkedin-in"></i></a>
+                  </div>
+                </div>
+              </div>
+              <h1 class="font-semibold text-xl my-1">Mary Slessor</h1>
+              <p>Data Analyst</p>
+            </div>
+            <!-- Instructor -->
+            <div class="flex flex-col items-center justify-center">
+              <div class="group relative rounded-2xl overflow-hidden h-[350px] lg:h-[300px] w-[300px] lg:w-[250px] bg-[url('../images/imgi_30_team-02.webp')] bg-cover bg-center">
+                <!-- <img src="images/imgi_29_team-01.webp" alt="" class="h-full w-full rounded-2xl"> -->
+                <div class="absolute top-0 bottom-0 left-0 right-0 bg-[var(--bg)] translate-y-[500px] group-hover:translate-y-0 transition-all duration-700 ease-in-out p-4">
+                  <!-- Socials -->
+                  <div class="flex flex-col gap-2 items-end">
+                    <a href="#" class="text-white border-2 border-white rounded-full p-[3px] hover:bg-white hover:text-[var(--primary)] transition-all duration-700 ease-in-out"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="text-white border-2 border-white rounded-full p-[3px] hover:bg-white hover:text-[var(--primary)] transition-all duration-700 ease-in-out"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="text-white border-2 border-white rounded-full p-[3px] hover:bg-white hover:text-[var(--primary)] transition-all duration-700 ease-in-out"><i class="fa-brands fa-linkedin-in"></i></a>
+                  </div>
+                </div>
+              </div>
+              <h1 class="font-semibold text-xl my-1">John Paul</h1>
+              <p>Frontend Developer</p>
+            </div>
+            <!-- Instructor -->
+            <div class="flex flex-col items-center justify-center">
+              <div class="group relative rounded-2xl overflow-hidden h-[350px] lg:h-[300px] w-[300px] lg:w-[250px] bg-[url('../images/imgi_31_team-03.webp')] bg-cover bg-center">
+                <!-- <img src="images/imgi_29_team-01.webp" alt="" class="h-full w-full rounded-2xl"> -->
+                <div class="absolute top-0 bottom-0 left-0 right-0 bg-[var(--bg)] translate-y-[500px] group-hover:translate-y-0 transition-all duration-700 ease-in-out p-4">
+                  <!-- Socials -->
+                  <div class="flex flex-col gap-2 items-end">
+                    <a href="#" class="text-white border-2 border-white rounded-full p-[3px] hover:bg-white hover:text-[var(--primary)] transition-all duration-700 ease-in-out"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="text-white border-2 border-white rounded-full p-[3px] hover:bg-white hover:text-[var(--primary)] transition-all duration-700 ease-in-out"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="text-white border-2 border-white rounded-full p-[3px] hover:bg-white hover:text-[var(--primary)] transition-all duration-700 ease-in-out"><i class="fa-brands fa-linkedin-in"></i></a>
+                  </div>
+                </div>
+              </div>
+              <h1 class="font-semibold text-xl my-1">Joy Amanda</h1>
+              <p>Graphics Designer</p>
+            </div>
+            <!-- Instructor -->
+            <div class="flex flex-col items-center justify-center">
+              <div class="group relative rounded-2xl overflow-hidden h-[350px] lg:h-[300px] w-[300px] lg:w-[250px] bg-[url('../images/imgi_32_team-04.webp')] bg-cover bg-center">
+                <!-- <img src="images/imgi_29_team-01.webp" alt="" class="h-full w-full rounded-2xl"> -->
+                <div class="absolute top-0 bottom-0 left-0 right-0 bg-[var(--bg)] translate-y-[500px] group-hover:translate-y-0 transition-all duration-700 ease-in-out p-4">
+                  <!-- Socials -->
+                  <div class="flex flex-col gap-2 items-end">
+                    <a href="#" class="text-white border-2 border-white rounded-full p-[3px] hover:bg-white hover:text-[var(--primary)] transition-all duration-700 ease-in-out"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="text-white border-2 border-white rounded-full p-[3px] hover:bg-white hover:text-[var(--primary)] transition-all duration-700 ease-in-out"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="text-white border-2 border-white rounded-full p-[3px] hover:bg-white hover:text-[var(--primary)] transition-all duration-700 ease-in-out"><i class="fa-brands fa-linkedin-in"></i></a>
+                  </div>
+                </div>
+              </div>
+              <h1 class="font-semibold text-xl my-1">Andre Harrison</h1>
+              <p>Cybersecurity Expert</p>
+            </div>
+           </div>
+           <!-- Mobile Instructors -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:hidden">
+              <!-- Mobile Instructor -->
+            <div class="flex flex-col items-center justify-center">
+              <div class="relative rounded-2xl overflow-hidden h-[350px] lg:h-[300px] w-[300px] lg:w-[250px] bg-[url('../images/imgi_29_team-01.webp')] bg-cover bg-center">
+              </div>
+              <h1 class="font-semibold text-xl my-1">Mary Slessor</h1>
+              <p>Data Analyst</p>
+              <!-- Socials -->
+                  <div class="flex gap-5 mt-3">
+                    <a href="#" class="text-[var(--primary)] border-2 border-[var(--primary)] rounded-full p-[3px] hover:bg-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="text-[var(--primary)] border-2 border-[var(--primary)] rounded-full p-[3px] hover:bg-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="text-[var(--primary)] border-2 border-[var(--primary)] rounded-full p-[3px] hover:bg-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"><i class="fa-brands fa-linkedin-in"></i></a>
+                  </div>
+            </div>
+              <!-- Mobile Instructor -->
+            <div class="flex flex-col items-center justify-center">
+              <div class="relative rounded-2xl overflow-hidden h-[350px] lg:h-[300px] w-[300px] lg:w-[250px] bg-[url('../images/imgi_30_team-02.webp')] bg-cover bg-center">
+              </div>
+              <h1 class="font-semibold text-xl my-1">John Paul</h1>
+              <p>Data Analyst</p>
+              <!-- Socials -->
+                  <div class="flex gap-5 mt-3">
+                    <a href="#" class="text-[var(--primary)] border-2 border-[var(--primary)] rounded-full p-[3px] hover:bg-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="text-[var(--primary)] border-2 border-[var(--primary)] rounded-full p-[3px] hover:bg-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="text-[var(--primary)] border-2 border-[var(--primary)] rounded-full p-[3px] hover:bg-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"><i class="fa-brands fa-linkedin-in"></i></a>
+                  </div>
+            </div>
+              <!-- Mobile Instructor -->
+            <div class="flex flex-col items-center justify-center">
+              <div class="relative rounded-2xl overflow-hidden h-[350px] lg:h-[300px] w-[300px] lg:w-[250px] bg-[url('../images/imgi_31_team-03.webp')] bg-cover bg-center">
+              </div>
+              <h1 class="font-semibold text-xl my-1">Joy Amanda</h1>
+              <p>Data Analyst</p>
+              <!-- Socials -->
+                  <div class="flex gap-5 mt-3">
+                    <a href="#" class="text-[var(--primary)] border-2 border-[var(--primary)] rounded-full p-[3px] hover:bg-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="text-[var(--primary)] border-2 border-[var(--primary)] rounded-full p-[3px] hover:bg-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="text-[var(--primary)] border-2 border-[var(--primary)] rounded-full p-[3px] hover:bg-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"><i class="fa-brands fa-linkedin-in"></i></a>
+                  </div>
+            </div>
+              <!-- Mobile Instructor -->
+            <div class="flex flex-col items-center justify-center">
+              <div class="relative rounded-2xl overflow-hidden h-[350px] lg:h-[300px] w-[300px] lg:w-[250px] bg-[url('../images/imgi_32_team-04.webp')] bg-cover bg-center">
+              </div>
+              <h1 class="font-semibold text-xl my-1">Andre Harrison/h1>
+              <p>Data Analyst</p>
+              <!-- Socials -->
+                  <div class="flex gap-5 mt-3">
+                    <a href="#" class="text-[var(--primary)] border-2 border-[var(--primary)] rounded-full p-[3px] hover:bg-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="text-[var(--primary)] border-2 border-[var(--primary)] rounded-full p-[3px] hover:bg-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="text-[var(--primary)] border-2 border-[var(--primary)] rounded-full p-[3px] hover:bg-[var(--primary)] hover:text-white transition-all duration-700 ease-in-out"><i class="fa-brands fa-linkedin-in"></i></a>
+                  </div>
+            </div>
+            </div>
+      </div>
+     </section>
+
+    <!-- Testimonials -->
+       <section class="w-full flex items-center justify-center py-20 px-4 overflow-x-hidden">
+         <div class="max-w-[1200px] mx-auto flex flex-col lg:flex-row items-start lg:items-center lg:gap-5 px-3">
+          <div class="text-center lg:text-left flex flex-col items-center lg:items-start justify-center">
+            <h4 class="text-sm font-semibold mb-2 text-[var(--ash)]">TESTIMONIALS</h4>
+            <h2 class="text-2xl lg:text-4xl text-[var(--secondary)] font-bold mb-3">What Our Students Have To Stay</h2>
+            <p class="text-md text-gray-400 w-[93%] lg:w-[95%]">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Id harum voluptas odio non sed dignissimos quidem quasi modi vero eum.</p>
+          </div>
+           <div>
+            <div class="splide w-full overflow-hidden" role="group" aria-label="Splide Basic HTML Example">
+            <div class="splide__track">
+		         <ul class="splide__list">
+			        <li class="splide__slide">
+                <div id="splide-box">
+                  <img src="../images/Untitled_design__45_-removebg-preview.png" alt="" class="absolute left-[80%] top-0 opacity-40">
+                  <img src="../images/imgi_22_testimonial-02.png" alt="" class="rounded-full mb-4">
+                <div class=" absolute top-[20%] left-[22%] lg:top-[23%] lg:left-[18%] bg-[var(--primary)] text-white flex items-center justify-center rounded-full p-2 h-[30px] w-[30px] border-4 border-white text-sm">
+                  <i class="fa-solid fa-quote-right"></i>
+                </div>
+                <p class="text-gray-400">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Non libero a quisquam quibusdam labore soluta asperiores necessitatibus facilis placeat laboriosam quaerat aperiam odio, consequatur corrupti voluptas aliquid? Dignissimos, quo sunt.</p>
+                <!-- Star -->
+                 <div class="my-2 text-[var(--primary)]">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                 </div>
+                 <h2 class="font-bold">John Kennedy</h2>
+                 <h4 class="font-light">Web Designer</h4>
+                </div>
+              </li>
+			        <li class="splide__slide">
+                <div id="splide-box">
+                  <img src="../images/Untitled_design__45_-removebg-preview.png" alt="" class="absolute left-[80%] top-0 opacity-40">
+                  <img src="../images/imgi_22_testimonial-02.png" alt="" class="rounded-full mb-4">
+                <div class=" absolute top-[20%] left-[22%] lg:top-[23%] lg:left-[18%] bg-[var(--primary)] text-white flex items-center justify-center rounded-full p-2 h-[30px] w-[30px] border-4 border-white text-sm">
+                  <i class="fa-solid fa-quote-right"></i>
+                </div>
+                <p class="text-gray-400">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Non libero a quisquam quibusdam labore soluta asperiores necessitatibus facilis placeat laboriosam quaerat aperiam odio, consequatur corrupti voluptas aliquid? Dignissimos, quo sunt.</p>
+                <!-- Star -->
+                 <div class="my-2 text-[var(--primary)]">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                 </div>
+                 <h2 class="font-bold">John Kennedy</h2>
+                 <h4 class="font-light">Web Designer</h4>
+                </div>
+              </li>
+              <li class="splide__slide">
+                <div id="splide-box">
+                  <img src="../images/Untitled_design__45_-removebg-preview.png" alt="" class="absolute left-[80%] top-0 opacity-40">
+                  <img src="../images/imgi_22_testimonial-02.png" alt="" class="rounded-full mb-4">
+                <div class=" absolute top-[20%] left-[22%] lg:top-[23%] lg:left-[18%] bg-[var(--primary)] text-white flex items-center justify-center rounded-full p-2 h-[30px] w-[30px] border-4 border-white text-sm">
+                  <i class="fa-solid fa-quote-right"></i>
+                </div>
+                <p class="text-gray-400">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Non libero a quisquam quibusdam labore soluta asperiores necessitatibus facilis placeat laboriosam quaerat aperiam odio, consequatur corrupti voluptas aliquid? Dignissimos, quo sunt.</p>
+                <!-- Star -->
+                 <div class="my-2 text-[var(--primary)]">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                 </div>
+                 <h2 class="font-bold">John Kennedy</h2>
+                 <h4 class="font-light">Web Designer</h4>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+           </div>
+      </div>
+    </section>
+    
+    <!-- Footer -->
+       <footer class="w-full bg-[var(--bg)]">
+        <div class="max-w-[1200px] mx-auto px-4 py-11 lg:py-24 flex flex-col items-center justify-center">
+          <div class="flex flex-col lg:flex-row items-start justify-center gap-7 mt-7">
+            <!-- foot1 -->
+            <div class="w-full lg:w-[45%]">
+              <a href="/"><img src="../images/imgi_1_logo-dark.png" /></a>
+              <p class="text-lg my-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Non aut illo corporis?</p>
+              <span class="flex items-center gap-2 text-lg"><p class="font-semibold">Location: </p>No 5 Preston Close, licester.</span>
+              <p class="text-lg"><span class="font-semibold">Call:</span> +234 906 835 1922</p>
+              <p class="text-lg"><span class="font-semibold">Email:</span> info@gmail.com</p>
+            </div>
+            <!-- foot2 -->
+             <div class="w-full lg:w-[25%] list-none flex flex-col gap-2">
+              <h2 class="font-semibold text-xl mb-2">Pages</h2>
+              <li><a href="/">Home</a></li>
+              <li><a href="/about">About</a></li>
+              <li><a href="/courses">Courses</a></li>
+              <li><a href="/contact">Contact</a></li>
+             </div>
+            <!-- foot3 -->
+             <div class="w-full lg:w-[25%] list-none flex flex-col gap-2">
+              <h2 class="font-semibold text-xl mb-2">Courses</h2>
+              <li><a href="/courses/data-analysis">Data Analysis</a></li>
+              <li><a href="#">Frontend Development</a></li>
+              <li><a href="#">Graphics Design</a></li>
+              <li><a href="#">Cybersecurity</a></li>
+             </div>
+            <!-- foot4 -->
+             <div class="w-full lg:w-[25%] list-none flex flex-col gap-2">
+              <h2 class="font-semibold text-xl mb-2">Socials</h2>
+              <div class="flex items-center gap-3">
+                <a href="#" class="text-blue-700 text-xl"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="text-cyan-600 text-xl"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" class="text-blue-700 text-xl"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="text-pink-700 text-xl"><i class="fa-brands fa-instagram"></i></a>
+              </div>
+             </div>
+          </div>
+
+          
+        </div>
+        
+       </footer>
+
+         <div class="w-full bg-[#d5d6d6] flex items-center justify-center">
+        <!-- Second Foot -->
+           <div class="max-w-[1200px] mx-auto py-5 px-2">
+            <p class="text-center">Copyright 2025 <a href="#" class="text-[var(--secondary)]">EduBlink</a> | Developed By <a href="https://www.ireskitech.com" class="text-[var(--secondary)]" target="_blank">Ireskitech</a></p>
+           </div>
+       </div>
+
+    <script src="../assets/js/index.js" defer></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+  </body>
+</html>
